@@ -1,67 +1,72 @@
 🛒 MiniMercado
-Sistema de Controle de Estoque e Caixa
+Sistema de Controle de Estoque e Caixa — C99
 
 <p align="center">
-<strong>Um sistema desenvolvido em linguagem C (C99) para gerenciamento de produtos, controle de estoque e operações de caixa.</strong>
+<img src="https://img.shields.io/badge/Linguagem-C99-blue?style=for-the-badge&logo=c" />
+<img src="https://img.shields.io/badge/Compilador-GCC-red?style=for-the-badge&logo=gnu" />
+<img src="https://img.shields.io/badge/Status-Desenvolvido-success?style=for-the-badge" />
 </p>
 
-📌 Sobre o projeto
+📖 Sobre o projeto
 
-O MiniMercado é um sistema desenvolvido em linguagem C, com o objetivo de auxiliar no gerenciamento das operações básicas de um estabelecimento comercial.
+O MiniMercado é um sistema desenvolvido em linguagem C (C99), voltado ao gerenciamento de estoque e operações de caixa de um estabelecimento comercial.
 
-O projeto contempla funcionalidades de controle de produtos, gerenciamento de estoque e operações de caixa, com foco em organização, segurança e boas práticas de programação.
+O projeto busca aplicar conceitos fundamentais de programação, organização modular, validação de dados e testes de software, proporcionando uma solução funcional para o controle das operações de um minimercado.
 
-⚙️ Tecnologias utilizadas
-Linguagem: C (padrão C99)
-Compilador: GCC
-Testes: Scripts automatizados em Shell
-Análise de memória: AddressSanitizer e UndefinedBehaviorSanitizer
-Testes de robustez: Fuzzing com Python
-🚀 Como executar
-1. Compilação
+🛠️ Tecnologias e ferramentas
+Tecnologia	Aplicação
+C (C99)	Desenvolvimento do sistema
+GCC	Compilação
+Shell Script	Automação dos testes
+Python 3	Testes de Fuzzing
+AddressSanitizer	Detecção de erros de memória
+UndefinedBehaviorSanitizer	Detecção de comportamentos indefinidos
+🚀 Instalação e execução
+Pré-requisitos
+GCC instalado;
+Python 3 (para execução do Fuzzer);
+Ambiente Linux ou compatível com os comandos utilizados.
+1. Clone o repositório
+bash
+git clone <URL_DO_REPOSITORIO>
 
-Certifique-se de possuir o GCC instalado. Em seguida, execute:
+2. Acesse a pasta do projeto
+bash
+cd MiniMercado
 
+3. Compile o programa
 bash
 gcc -Wall -Wextra -pedantic -std=c99 -o minimercado main.c
 
-2. Inicialização
-
-Após a compilação, execute o programa:
-
+4. Execute
 bash
 ./minimercado
 
-3. Primeira execução
+💡 Primeira execução: utilize a opção 6 no menu para carregar os produtos de demonstração.
+🧪 Testes
 
-Na primeira inicialização, recomenda-se selecionar a opção 6 — Produtos de demonstração, para carregar os produtos utilizados como exemplo e facilitar a exploração do sistema.
-
-🧪 Testes e validação
-
-O projeto conta com ferramentas para verificar o funcionamento e a robustez do sistema.
+O projeto possui scripts para testes automatizados e verificação de robustez.
 
 Testes automatizados
 bash
 cd testes
 ./executar_testes.sh
 
+Testes com sanitizadores
 
-Para executar os testes com AddressSanitizer e UndefinedBehaviorSanitizer, utilize:
+Para executar os testes com AddressSanitizer e UndefinedBehaviorSanitizer:
 
 bash
 SAN=1 ./executar_testes.sh
 
 Testes de Fuzzing
 
-Para realizar testes de robustez utilizando entradas geradas automaticamente:
+Para executar 1000 iterações de testes com entradas geradas automaticamente:
 
 bash
 python3 testes/fuzz.py ./minimercado 1000
 
-
-O último argumento representa a quantidade de execuções do teste.
-
-📁 Organização do projeto
+📂 Estrutura do projeto
 text
 MiniMercado/
 │
@@ -75,22 +80,17 @@ MiniMercado/
 │   └── Versões iniciais dos módulos (v1)
 │
 ├── capturas/
-│   └── Registros visuais do projeto
+│   └── Capturas de tela do sistema
 │
 └── docs/
     └── Fluxograma do sistema
 
-
-Descrição dos diretórios:
-
-versoes_iniciais/ — Armazena a primeira versão de cada módulo, incluindo implementações iniciais e falhas identificadas durante o desenvolvimento.
-capturas/ — Contém capturas de tela e registros visuais do sistema.
-docs/ — Reúne a documentação do projeto, incluindo o fluxograma de funcionamento.
-testes/ — Contém os scripts de testes automatizados e de fuzzing.
-👥 Equipe de desenvolvimento
-
-Projeto desenvolvido em equipe por:
-
+Organização dos diretórios
+testes/ — Scripts de testes automatizados e Fuzzing.
+versoes_iniciais/ — Primeiras versões dos módulos, incluindo falhas identificadas durante o desenvolvimento.
+capturas/ — Registros visuais do sistema.
+docs/ — Documentação e fluxograma do projeto.
+👨‍💻 Equipe de desenvolvimento
 Integrante	Matrícula
 Pedro Eduardo Ferreira Carvalho	5179926
 Deivid Rodrigues Santos	5183163
@@ -98,7 +98,9 @@ Heitor Felix de Freitas	5178046
 Raissa Ribeiro de Paiva	1231408
 
 <p align="center">
-<strong>MiniMercado — Controle, organização e eficiência.</strong>
+<strong>🛒 MiniMercado</strong>
 <br>
+Sistema de Controle de Estoque e Caixa
+<br><br>
 Desenvolvido em C99.
 </p>
